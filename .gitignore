@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Environment variables (never commit API keys)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
